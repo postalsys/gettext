@@ -81,8 +81,8 @@ describe('parseMo', () => {
 
     describe('matches gettext-parser 7.0.1 mo.parse()', () => {
         it('finds the catalogs to compare', () => {
-            // the fixtures (6) and the EmailEngine copies (11)
-            assert.ok(MO_FILES.length >= 17, MO_FILES.join('\n'));
+            // the fixtures (6) and the EmailEngine copies (16)
+            assert.ok(MO_FILES.length >= 22, MO_FILES.join('\n'));
         });
 
         for (const file of MO_FILES) {
